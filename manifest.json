@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "put-call-parity",
+      "name": "No-Arbitrage & Put-Call Parity",
+      "short_description": "Explore the foundational no-arbitrage principle linking European call and put prices. Build arbitrage portfolios and visualize payoff diagrams interactively.",
+      "task": "pricing",
+      "subcategory": "foundations",
+      "tags": ["no-arbitrage", "put-call-parity", "payoff"],
+      "year_introduced": 1969,
+      "key_paper": "Stoll (1969)",
+      "complexity": "beginner",
+      "use_cases": ["Arbitrage detection", "Option relationship validation", "Synthetic position construction"],
+      "related_models": ["black-scholes", "strategy-lab"]
+    }
+  ]
+}
